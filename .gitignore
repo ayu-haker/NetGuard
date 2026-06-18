@@ -1,0 +1,39 @@
+# Flutter
+.dart_tool/
+.packages
+pubspec.lock
+**/doc/api/
+flutter_export_environment.sh
+
+# Android
+*.iml
+.gradle/
+/local.properties
+/.idea
+build/
+app-release.apk
+*.aab
+*.jks
+*.keystore
+*.hprof
+*.snap
+local.properties
+
+# iOS
+ios/.generated/
+ios/Pods/
+ios/.symlinks/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Platform
+android/app/release/
